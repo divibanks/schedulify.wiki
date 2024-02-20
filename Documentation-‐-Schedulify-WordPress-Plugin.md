@@ -14,7 +14,7 @@ To install Schedulify, follow these simple steps:
 1. Click on the Upload Plugin button and choose the downloaded zip file.
 1. `Activate` the plugin once the installation is complete.
 
-From WordPress Admin Dashboard
+### From WordPress Admin Dashboard
 
 1. Go to the WordPress admin dashboard
 3. Navigate to `Plugins` > `Add New`
@@ -52,8 +52,8 @@ Conveniently access the list of scheduled posts directly from the WordPress dash
 
 For detailed guidance and support, refer to the following resources:
 
-* Documentation: [Schedulify Documentation](https://wpcorner.co/docs/schedulify/)
-* Support: [Get Support](https://wpcorner.co/contact)
+* Documentation: [Schedulify Documentation](https://github.com/lumumbapl/Schedulify/wiki/Documentation)
+* Support: [Get Support](https://github.com/lumumbapl/Schedulify/issues)
 
 ## Frequently Asked Questions (FAQs)
 
@@ -73,6 +73,6 @@ Enabling email notifications ensures that administrators receive instant notific
 
 Schedulify allows you to control access by specifying user roles that are authorized to manage the plugin settings. This enhances security and ensures that only authorized users can configure the plugin.
 
-### Where can I find detailed documentation and get support?
+### Where can I get support?
 
-Refer to our [Documentation](https://wpcorner.co/docs/schedulify/) for comprehensive guidance on Schedulify. For support, visit our [Support Page](https://wpcorner.co/contact).
+For support, go to [Schedulify's Support page](https://github.com/lumumbapl/Schedulify/issues). Search through the already existing issues before opening a new issue. 
