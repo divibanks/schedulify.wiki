@@ -1,4 +1,4 @@
-## Introduction
+## Schedulify WordPress Plugin
 
 Welcome to Schedulify - the ultimate WordPress plugin designed to enhance and automate the management of scheduled posts on your WordPress site. Schedulify addresses common challenges related to scheduled post publication and provides valuable features for administrators.
 
